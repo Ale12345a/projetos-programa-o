@@ -26,8 +26,7 @@ end
 [["kitten", "sitting", 3],["iefp", "ieefp", 1],["iefp", "iefp", 0],["", "abc", 3],["abc", "", 3],["flaw", "lawn", 2]].each do |a, b, esperado|
   obtido = levenshtein(a, b)
   estado = obtido == esperado ? "ok " : "FALHA"
-  puts "#{estado} levenshtein(#{a.inspect}, #{b.inspect}) = " \
-  "#{obtido} (esperado #{esperado})"
+  puts "#{estado} levenshtein(#{a.inspect}, #{b.inspect}) = " \ "#{obtido} (esperado #{esperado})"
 end
 
 #ok  levenshtein("kitten", "sitting") = 3 (esperado 3)

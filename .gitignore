@@ -20,3 +20,11 @@ TestResults/
 
 # User-specific files
 *.log
+# Configuração local da loja de treino
+Learning/curso_cibersegurança/Análises_de_vulnerabilidades-iniciação/loja_9192/codigo/config.php
+
+# Ficheiros sensíveis dos exercícios
+Learning/curso_cibersegurança/Análises_de_vulnerabilidades-iniciação/loja_9192/utilizadores_sal.txt
+Learning/curso_cibersegurança/Enquadramento_operacional_da_cibersegurança/openssl-cryptography-digital-signatures/
+Learning/curso_cibersegurança/Enquadramento_operacional_da_cibersegurança/verificar_a_tua_palavra_passe.txt
+Learning/curso_cibersegurança/Introdução_às_técnicas_de_análise_de_evidências/projeto_final/evidencias/sistema/.bash_history

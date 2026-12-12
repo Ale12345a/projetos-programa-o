@@ -1,0 +1,7 @@
+alert icmp any any -> $HOME_NET any (msg:"9195 ping ao servidor"; itype:8; sid:9195001; rev:1;)
+alert http any any -> $HOME_NET any (msg:"9195 pedido a pasta /backup";
+flow:established,to_server; http.uri; content:"/backup"; nocase; sid:9195002; rev:1;)
+alert http any any -> $HOME_NET any (msg:"9195 pedido a pasta .git";
+flow:established,to_server; http.uri; content:"/.git; nocase; sid:919503; rev:1;)
+alert http any any -> $HOME_NET any (msg:"9195 ferramenta de varrimento Nikto"; flow:established,to_server; http.user_agent; content:"Nikto"; nocase; sid:9195004; rev:1;)
+alert tcp any any -> $HOME_NET 22 (msg:"9195 tentativa de entrada por SSH"; flags:S,CE; sid:9195005; rev:1;)

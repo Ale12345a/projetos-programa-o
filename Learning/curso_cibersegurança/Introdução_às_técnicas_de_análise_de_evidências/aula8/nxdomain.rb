@@ -7,3 +7,5 @@ falhas = linhas.count { |l| l.include?("NXDOMAIN") }
 puts "#{falhas} de #{linhas.size} = #{(100.0 * falhas / linhas.size).round(1)}%"
 
 #39 de 64 = 60.9%
+
+#NXDOMAIN - non-existent domain (domínio que não existe).

@@ -4,12 +4,24 @@ require "uri"
 CHAVE = ENV["GOOGLE_MAPS_API_KEY"]
 
 def url_geocodificacao(morada, chave)
-  URI::HTTPS.build(host: "maps.googleapis.com",path: "/maps/api/geocode/json",query: URI.encode_www_form("address" => morada, "key" => chave)).to_s
+  URI::HTTPS.build(
+    host:  "maps.googleapis.com",
+    path:  "/maps/api/geocode/json",
+    query: URI.encode_www_form("address" => morada, "key" => chave)
+  ).to_s
 end
 
 def url_mapa_estatico(pontos, chave)
   marcadores = pontos.map { |lat, lon| "#{lat},#{lon}" }
-  URI::HTTPS.build(host: "maps.googleapis.com",path: "/maps/api/staticmap",query: URI.encode_www_form([["size", "640x400"], ["maptype", "roadmap"]] + marcadores.map { |m| ["markers", "color:red|#{m}"] } + [["key", chave]])).to_s
+  URI::HTTPS.build(
+    host:  "maps.googleapis.com",
+    path:  "/maps/api/staticmap",
+    query: URI.encode_www_form(
+      [["size", "640x400"], ["maptype", "roadmap"]] +
+      marcadores.map { |m| ["markers", "color:red|#{m}"] } +
+      [["key", chave]]
+    )
+  ).to_s
 end
 
 if CHAVE.nil? || CHAVE.empty?
@@ -21,10 +33,13 @@ end
 exemplo = CHAVE || "<CHAVE>"
 
 puts "Geocodificacao:"
-puts " " + url_geocodificacao("Rua de Sao Francisco 4, Maia, Portugal", exemplo)
+puts "  " + url_geocodificacao("Rua de Sao Francisco 4, Maia, Portugal", exemplo)
 puts
 puts "Mapa estatico com os IPs do caso:"
-puts " " + url_mapa_estatico([[38.7223, -9.1393],[-23.5505, -46.6333],[55.7558, 37.6173]], exemplo)
+puts "  " + url_mapa_estatico([[38.7223, -9.1393],
+                              [-23.5505, -46.6333],
+                              [55.7558, 37.6173]], exemplo)
+
 
 #GOOGLE_MAPS_API_KEY nao esta definida no ambiente.
 #As chamadas nao sao feitas; abaixo ficam os URLs que seriam usados.
@@ -47,3 +62,10 @@ puts " " + url_mapa_estatico([[38.7223, -9.1393],[-23.5505, -46.6333],[55.7558, 
 #URI::HTTPS.build(...) - Monta um endereço a partir das partes, aplicando as regras de codificação.
 #URI.encode_www_form(hash) - Converte pares nome-valor para o formato de consulta, escapando os caracteres especiais.
 #host: path: query: - Passam-se pelo nome e não pela posição, o que torna a chamada legível e independente da ordem.
+
+#URI::HTTPS.build( - monta um endereço HTTPS, peça a peça
+#host:  "maps.googleapis.com" - para onde vai: o servidor de mapas da Google
+#path:  "/maps/api/geocode/json" - Que serviço: transformar uma morada em coordenadas
+#query: URI.encode_www_form("address" => morada, - O recado: a morada, escrita de forma segura para ir num endereço web...
+#"key" => chave) - ... e a chave, que diz à Google quem pergunta.
+#).to_s - Junta tudo num só texto

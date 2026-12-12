@@ -1,0 +1,8 @@
+
+============================================================================
+S01 — conta2.rb (ficha A1, passo 4)
+Os ficheiros da pasta evidencias, incluindo o escondido.
+============================================================================
+0
+
+O que tem o .bash_history (os comandos escritos no servidor; nao tem horas):

@@ -25,18 +25,17 @@ CANDIDATOS.each do |c|
   puts c.ljust(26) + marca.ljust(20) + dist.to_s.ljust(6) + veredito
 end
 
-#DOMINIO SUSPEITO MARCA MAIS PROXIMA DIST VEREDITO
+#DOMINIO SUSPEITO          MARCA MAIS PROXIMA  DIST VEREDITO
 #--------------------------------------------------------------------------
-#iefp.pt iefp.pt 0 legitimo (identico)
-#iefp-pt.com iefp.pt 5 sem semelhanca
-#secure-iefp-pt.com iefp.pt 12 sem semelhanca
-#ieefp.pt iefp.pt 1 SUSPEITO — parecido com a marca
-#lefp.pt iefp.pt 1 SUSPEITO — parecido com a marca
-#cgd-pt.com cgd.pt 5 sem semelhanca
-#cgd.pt cgd.pt 0 legitimo (identico)
-#ctt-encomendas.pt ctt.pt 11 sem semelhanca
-#ctt.pt ctt.pt 0 legitimo (identico)
-#millenniumbcp-seguro.pt millenniumbcp.pt 7 sem semelhanca
-#www.publico.pt iefp.pt 7 sem semelhanca
+#iefp.pt                   iefp.pt             0     legitimo (identico)
+#iefp-pt.com               iefp.pt             5     sem semelhanca
+#secure-iefp-pt.com        iefp.pt             12    sem semelhanca
+#ieefp.pt                  iefp.pt             1     SUSPEITO — parecido com a marca
+#lefp.pt                   iefp.pt             1     SUSPEITO — parecido com a marca
+#cgd-pt.com                cgd.pt              5     sem semelhanca
+#cgd.ptctt-encomendas.pt   cgd.pt              17    sem semelhanca
+#ctt.pt                    ctt.pt              0     legitimo (identico)
+#millenniumbcp-seguro.pt   millenniumbcp.pt    7     sem semelhanca
+#www.publico.pt            iefp.pt             7     sem semelhanca
 
 #.sub(padrao,"") - Remove a primeira ocorrência. Com \A no padrão, garante que é no princípio.

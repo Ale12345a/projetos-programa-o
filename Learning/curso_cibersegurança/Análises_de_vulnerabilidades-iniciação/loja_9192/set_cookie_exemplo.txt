@@ -1,0 +1,7 @@
+HTTP/1.1 200 OK
+Content-Type: text/html; charset=utf-8
+Set-Cookie: SESSAO=8a3f1c9e; Path=/
+Cache-Control: no-store
+
+Exemplo didático local. A loja estática não cria este cookie.
+dcebgaf

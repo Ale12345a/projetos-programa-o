@@ -1,0 +1,25 @@
+VERIFICADOR DE FUGAS — relatório de verificação           (LABORATÓRIO)
+-----------------------------------------------------------------------
+Palavra-passe verificada : (não mostrada)
+Hash calculado (SHA-1)   : 8E6DCB525E754B10A0FA108E531C33742B342B4A
+Enviado ao serviço       : 8E6DC
+Linhas recebidas         : 1912
+Procurado nas linhas     : 8E6DCB525E754B10A0FA108E531C33742B342B4A
+Encontrado               : não
+-----------------------------------------------------------------------
+CONCLUSÃO: esta palavra-passe não aparece em nenhuma fuga conhecida.
+
+Responder: o que enviou ela ao serviço? O que procurou na resposta? Quem tem
+razão?
+
+Respostas:
+O que enviou 8E6DC: só o prefixo, como deve ser.
+
+O que procurou O hash INTEIRO, 40 caracteres, numa lista em que cada linha só tem os
+35 do sufixo.
+
+Porque diz «não» Procura o que o serviço nunca devolve. Não está avariado: faz a
+pergunta errada.
+
+Quem tem razão Tu, e o site. A palavra aparece mais de 42 mil vezes: muda-se onde for
+usada, e liga-se a dupla verificação.

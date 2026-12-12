@@ -24,7 +24,7 @@ puts "-" * 92
 resultados = ligacoes.map do |(origem, destino), eventos|
   next if eventos.size < MINIMO_LIGACOES
   eventos.sort_by!(&:first)
-  
+
   intervalos = eventos.each_cons(2).map { |(t1, _), (t2, _)| t2 - t1 }
   m = calc_media(intervalos)
   d = calc_desvio(intervalos)

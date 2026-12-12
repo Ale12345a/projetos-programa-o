@@ -1,0 +1,47 @@
+# entradas_s05.txt — registo de entradas no email da Ferreira & Matos (LABORATÓRIO)
+# Três excertos do mesmo registo, de três noites diferentes. Uma linha por tentativa:
+# data e hora · endereço de onde veio · conta · resultado.
+# Os endereços são de documentação (RFC 5737) e as contas são inventadas.
+# O registo nunca mostra a palavra-passe tentada: só se acertou ou não.
+
+## Excerto A — noite de 24 para 25 de novembro de 2026
+2026-11-25 02:41:03  203.0.113.45  rececao@ferreira-matos.example        FALHOU (palavra-passe errada)
+2026-11-25 02:41:11  203.0.113.45  rececao@ferreira-matos.example        FALHOU (palavra-passe errada)
+2026-11-25 02:41:18  203.0.113.45  rececao@ferreira-matos.example        FALHOU (palavra-passe errada)
+2026-11-25 02:41:26  203.0.113.45  rececao@ferreira-matos.example        FALHOU (palavra-passe errada)
+2026-11-25 02:41:33  203.0.113.45  rececao@ferreira-matos.example        FALHOU (palavra-passe errada)
+2026-11-25 02:41:41  203.0.113.45  rececao@ferreira-matos.example        FALHOU (palavra-passe errada)
+2026-11-25 02:41:53  203.0.113.45  rececao@ferreira-matos.example        CONTA BLOQUEADA 15 MIN (6 falhas seguidas)
+
+## Excerto B — noite de 26 para 27 de novembro de 2026
+2026-11-27 03:05:02  198.51.100.11  ana.ferreira@ferreira-matos.example   ENTROU
+2026-11-27 03:05:06  198.51.100.37  rui.costa@ferreira-matos.example      FALHOU (palavra-passe errada)
+2026-11-27 03:05:09  192.0.2.140    marta.lopes@ferreira-matos.example    FALHOU (conta inexistente)
+2026-11-27 03:05:13  198.51.100.52  joao.matos@ferreira-matos.example     ENTROU
+2026-11-27 03:05:17  203.0.113.8    paulo.reis@ferreira-matos.example     FALHOU (palavra-passe errada)
+2026-11-27 03:05:20  198.51.100.11  sofia.nunes@ferreira-matos.example    FALHOU (conta inexistente)
+2026-11-27 03:05:24  192.0.2.201    carla.matos@ferreira-matos.example    FALHOU (palavra-passe errada)
+2026-11-27 03:05:29  203.0.113.77   tiago.alves@ferreira-matos.example    FALHOU (conta inexistente)
+2026-11-27 03:05:33  198.51.100.37  helena.dias@ferreira-matos.example    FALHOU (palavra-passe errada)
+2026-11-27 03:05:36  192.0.2.140    nuno.pires@ferreira-matos.example     FALHOU (conta inexistente)
+2026-11-27 03:05:40  198.51.100.90  ines.rocha@ferreira-matos.example     FALHOU (palavra-passe errada)
+2026-11-27 03:05:44  203.0.113.8    bruno.sa@ferreira-matos.example       FALHOU (palavra-passe errada)
+
+## Excerto C — noite de 28 para 29 de novembro de 2026
+2026-11-29 03:12:47  192.0.2.66   diretor.financeiro@ferreira-matos.example  PALAVRA-PASSE CERTA
+2026-11-29 03:12:48  192.0.2.66   diretor.financeiro@ferreira-matos.example  SEGUNDO FATOR: pedido enviado à aplicação do telemóvel
+2026-11-29 03:14:48  192.0.2.66   diretor.financeiro@ferreira-matos.example  SEGUNDO FATOR: RECUSADO no telemóvel — entrada negada
+
+
+Respostas:
+Excerto A Uma conta, um endereço, seis falhas em 38 segundos. Adivinhar online —
+e o bloqueio travou: ninguém entrou.
+
+Excerto B Doze contas, uma tentativa cada, de oito endereços. São credenciais
+vazadas: o bloqueio não vê nada, e duas entraram.
+
+Excerto C Uma conta, a palavra-passe certa à primeira, às 3h12. A dupla verificação
+recusou: travou o que a palavra-passe já não travava.
+
+O que se conclui Em B as duas contas reutilizavam a palavra-passe. Em C é preciso mudá-la
+já: o atacante conhece-a.

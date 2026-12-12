@@ -28,15 +28,15 @@ end
   puts d.ljust(24) + (s.empty? ? "sem sinais" : "ALERTA: " + s.join("; "))
 end
 
-#iefp.pt sem sinais
-#iefp-pt.com ALERTA: contem a marca 'iefp' fora do dominio oficial (iefp.pt)
-#secure-iefp-pt.com ALERTA: contem a marca 'iefp' fora do dominio oficial (iefp.pt)
-#ieefp.pt ALERTA: erro de digitacao (distancia 1)
-#lefp.pt ALERTA: erro de digitacao (distancia 1)
-#cgd-pt.com ALERTA: contem a marca 'cgd' fora do dominio oficial (cgd.pt)
-#ctt-encomendas.pt ALERTA: contem a marca 'ctt' fora do dominio oficial (ctt.pt)
+#iefp.pt                 sem sinais
+#iefp-pt.com             ALERTA: contem a marca 'iefp' fora do dominio oficial (iefp.pt)
+#secure-iefp-pt.com      ALERTA: contem a marca 'iefp' fora do dominio oficial (iefp.pt)
+#ieefp.pt                ALERTA: erro de digitacao (distancia 1)
+#lefp.pt                 ALERTA: erro de digitacao (distancia 1)
+#cgd-pt.com              ALERTA: contem a marca 'cgd' fora do dominio oficial (cgd.pt)
+#ctt-encomendas.pt       ALERTA: contem a marca 'ctt' fora do dominio oficial (ctt.pt)
 #millenniumbcp-seguro.pt ALERTA: contem a marca 'millenniumbcp' fora do dominio oficial (millenniumbcp.pt)
-#www.publico.pt sem sinais
+#www.publico.pt          sem sinais
 
 #MARCAS = { "iefp" => "iefp.pt",... } - Agora um hash: o nome da marca e o domínio oficial. Separar os dois é o que permite fazer as duas perguntas.
 #d = dominio.sub(/\Awww\./, "") - Normaliza retirando o www..

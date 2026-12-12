@@ -40,3 +40,8 @@ end
 #de = cab[/^From:.*<([^>]+)>/, 1] - Extrai o endereço do remetente. A forma texto[padrao, n] devolve diretamente o grupo n, sem passar por um objeto de correspondência.
 #resp = cab[/^Reply-To:\s*(\S+)/,1] - O endereço para onde a resposta iria — que o utilizador nunca vê antes de carregar em «responder».
 #if de.split("@").last != resp.split("@").last - Compara os domínios dos dois endereços. Diferirem é um sinal clássico de fraude.
+
+#SPF o dono do domínio publica quem pode enviar em seu nome — este servidor não estava na lista - o remetente não é quem diz
+#DKIM a mensagem devia trazer assinatura do domínio — não traz nenhuma - a assinatura não confere
+#DMARC a política que diz o que fazer quando os dois falham — falhou - a política do domínio foi violada
+#Received a mensagem passou pelo 203.0.113.9

@@ -1,0 +1,39 @@
+LOJA DE TREINO — UFCD 9192, Análise de vulnerabilidades
+
+Esta pasta chama-se loja_9192 e é a tua pasta de trabalho até ao fim da unidade.
+Tudo o que receberes pelo chat nas próximas sessões grava-se AQUI, ao lado deste
+ficheiro.
+
+O QUE TENS AQUI DENTRO
+
+  loja      A loja de treino a funcionar. Abre o ficheiro loja\index.html com
+            duplo clique: abre no teu navegador. Não precisas de Internet nem de
+            instalar nada. É uma loja inventada, e é a única aplicação que podes
+            analisar nesta unidade. Os restantes objetos são ficheiros locais
+            fornecidos pelo formador.
+
+  codigo    O código-fonte da loja: os ficheiros PHP e JavaScript que, numa loja
+            verdadeira, correriam no servidor e no navegador. É para LER. Abre-se
+            com o Bloco de Notas (Windows) ou o TextEdit (Mac), ou com o VS Code.
+
+QUANDO SE ABRE UM FICHEIRO DA PASTA codigo
+
+  Só quando uma ficha de atividades o nomeia:
+    A3, passo 7 (sessão 3)   codigo\js\comentarios.js
+    A4, passo 1 (sessão 4)   codigo\config.php
+    A6, passo 6 (sessão 6)   codigo\config.php
+    A7, passo 5 (sessão 7)   codigo\js\carrinho.js
+  Os outros ficheiros (login.php, perfil.php, pesquisa.php, upload.php) são para
+  consulta em casa, com o manual. Nada nesta pasta se corre nem se altera.
+
+COMO A LOJA E O CÓDIGO SE LIGAM
+
+Numa loja verdadeira, o código da pasta codigo corre num servidor. Aqui, para não
+teres de instalar nada, a loja funciona dentro do teu navegador e faz exatamente o
+que o código da pasta codigo manda fazer — com os mesmos defeitos.
+
+A REGRA
+
+Analisa apenas a loja de treino e os ficheiros locais indicados pelo formador.
+Qualquer outro sistema, não. Em Portugal o acesso ilegítimo a sistemas informáticos
+é crime, e a tentativa também é punível.
